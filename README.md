@@ -1,8 +1,12 @@
-# SubFlow CRM
+# SubFlow
 
-CRM web para operação de clubes de assinatura: assinantes, entregas, estoque, planos, financeiro e integrações — com cobrança recorrente, logística e conformidade LGPD em uma única interface.
+**Plataforma vertical de gestão de clubes de assinatura** — comércio por assinatura e fulfillment em uma única interface: planos, assinantes, estoque, entregas, financeiro e integrações, com cobrança recorrente, logística e conformidade LGPD.
 
-> **EN:** Web CRM for subscription-club operations — subscribers, deliveries, inventory, plans, finance and integrations, with recurring billing, logistics and LGPD (Brazilian data-protection) compliance in a single interface.
+> **EN:** Vertical SaaS platform for subscription-club operations — subscription commerce and fulfillment in a single interface: plans, subscribers, inventory, deliveries, finance and integrations, with recurring billing, logistics and LGPD (Brazilian data-protection) compliance.
+
+## O que ele é — e o que não é
+
+O SubFlow **não é um CRM**: não há funil de vendas, pipeline de leads ou campanhas de marketing. Ele é o **sistema operacional do clube de assinatura** — a camada que liga a venda recorrente à operação física e ao dinheiro: plano e composição de insumos → estoque → separação, etiqueta e entrega → avaliação e reclamação → saldo e saque. Em categorias de mercado: *subscription commerce & fulfillment platform*, com elementos de OMS (gestão de pedidos) e backoffice financeiro, em modelo B2B2C — a plataforma serve o clube, que serve o assinante, inclusive via integração headless com o site do clube.
 
 ## O problema
 
