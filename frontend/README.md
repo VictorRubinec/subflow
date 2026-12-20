@@ -1,6 +1,6 @@
-# SubFlow CRM — Front-End
+# SubFlow — Front-End
 
-Portal web SPA do **SubFlow CRM**, plataforma B2B2C para operação de clubes de assinatura, cobrança recorrente, logística de entregas, integração headless com sites externos e conformidade LGPD.
+Portal web SPA do **SubFlow**, plataforma vertical B2B2C de gestão de clubes de assinatura (comércio por assinatura e fulfillment): cobrança recorrente, logística de entregas, integração headless com sites externos e conformidade LGPD. Não é um CRM — é o sistema operacional da operação do clube.
 
 ## Stack & Design System
 
